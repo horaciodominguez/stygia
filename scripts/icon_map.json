@@ -299,12 +299,6 @@
       "lucide": "flag"
     },
     {
-      "file": "glasses.svg",
-      "tier": "brand",
-      "notes": "Legacy unmapped asset",
-      "preserve": true
-    },
-    {
       "file": "globe-alt.svg",
       "tier": "universal",
       "notes": "Language / globe",
@@ -391,8 +385,8 @@
     {
       "file": "link-broken.svg",
       "tier": "universal",
-      "notes": "Unlink; same drawing as link — PMA swaps classes on hover; state is the green chrome when unsynced",
-      "aliasOf": "link.svg"
+      "notes": "Unlink / broken link glyph for .ic_s_unlink",
+      "lucide": "unlink"
     },
     {
       "file": "link.svg",
@@ -427,13 +421,7 @@
     {
       "file": "logo.svg",
       "tier": "brand",
-      "notes": "In-app logo",
-      "preserve": true
-    },
-    {
-      "file": "logo_left.svg",
-      "tier": "brand",
-      "notes": "Sidebar logo",
+      "notes": "Docs/preview logo (not used by PMA chrome; login uses logo-login)",
       "preserve": true
     },
     {

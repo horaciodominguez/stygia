@@ -278,70 +278,103 @@
 }
 
 // --- Drag & Drop / SQL Import Overlay ---
+// Contract matches PMA JS (fadeIn/fadeOut/slideDown) and Bootstrap theme:
+// start at display:none — do NOT use opacity/pointer-events/max-height hacks.
 .pma_drop_handler {
-  position: absolute;
-  bottom: 40px;
-  left: 8px;
-  right: 8px;
-  background: $bg-surface-2;
-  color: $text-secondary;
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba($bg-body, 0.82);
+  color: $text-primary;
+  z-index: 999;
+  font-size: 1.75rem;
+  font-weight: 500;
   text-align: center;
-  padding: 12px;
-  font-size: 0.8em;
-  border: 1px dashed $border-strong;
-  border-radius: $border-radius-sm;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.2s ease;
-  z-index: 10;
+  padding-top: 20%;
+  box-sizing: border-box;
 }
 
 .pma_sql_import_status {
-  position: absolute;
+  display: none;
+  position: fixed;
   bottom: 0;
-  left: 0;
-  right: 0;
-  background: $bg-surface-2;
-  border-top: 1px solid $border-default;
-  padding: 0;
-  z-index: 10;
-  max-height: 0;
+  right: 25px;
+  width: min(400px, calc(100vw - 2rem));
+  border: 1px solid $border-strong;
+  background: $bg-surface;
+  border-radius: $border-radius;
+  box-shadow: $shadow-lg;
+  z-index: 998;
   overflow: hidden;
-  transition: max-height 0.3s ease;
 
   h2 {
-    font-size: 0.8em;
-    font-weight: 500;
-    color: $text-secondary;
-    padding: 6px 10px;
+    background: $bg-surface-2;
+    border-bottom: 1px solid $border-default;
+    padding: 0.45rem 0.65rem;
     margin: 0;
-    display: flex;
-    align-items: center;
-    gap: 6px;
+    color: $text-primary;
+    font-size: 0.95rem;
+    font-weight: 500;
 
-    .close,
-    .minimize {
+    .minimize,
+    .close {
+      float: right;
+      margin-left: 0.35rem;
+      padding: 0 0.5rem;
       cursor: pointer;
       color: $text-secondary;
-      font-size: 1em;
+      border-radius: $border-radius-sm;
 
-      &:hover {
+      &:hover,
+      &:focus-visible {
         color: $text-primary;
+        background: $bg-hover;
+      }
+    }
+
+    .close {
+      display: none;
+    }
+  }
+
+  div {
+    height: 270px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+      padding: 0.55rem 0.75rem;
+      border-bottom: 1px solid $border-default;
+      color: $text-primary;
+      background: $bg-surface;
+
+      .filesize {
+        float: right;
+        color: $text-secondary;
       }
     }
   }
 }
 
-// Show drag handler when dragging over
-#pma_navigation.dragover .pma_drop_handler {
-  opacity: 1;
-  pointer-events: auto;
-}
+.pma_drop_result h2 {
+  background: $bg-surface-2;
+  padding: 0.45rem 0.65rem;
+  margin: 0;
+  color: $text-primary;
+  font-size: 0.95rem;
+  font-weight: 500;
 
-// Show import status when there are imports
-#pma_navigation.has-imports .pma_sql_import_status {
-  max-height: 200px;
-  overflow: auto;
+  .close:hover,
+  .close:focus-visible {
+    background: $bg-hover;
+    cursor: pointer;
+  }
 }
 
 #pma_navigation_header {

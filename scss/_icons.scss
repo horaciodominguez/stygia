@@ -221,7 +221,7 @@ a.disabled .icon,
 .ic_b_versions { @include icon-mask("../img/version.svg"); }
 .ic_s_lang { @include icon-mask("../img/language.svg"); }
 .ic_s_link,
-.ic_s_unlink { @include icon-mask("../img/link.svg"); }
+.ic_s_unlink { @include icon-mask("../img/link-broken.svg"); }
 .ic_s_lock { @include icon-mask("../img/lock.svg"); }
 .ic_s_unlock { @include icon-mask("../img/lock-open.svg"); }
 .ic_s_loggoff { @include icon-mask("../img/sign-out.svg"); }

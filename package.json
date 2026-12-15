@@ -1,6 +1,6 @@
 {
   "name": "stygia",
-  "version": "2.2.3",
+  "version": "2.2.4",
   "description": "A dark, elegant theme for phpMyAdmin 6.x inspired by the mythological river Styx.",
   "private": true,
   "scripts": {
@@ -19,6 +19,7 @@
     "sass": "^1.77.0"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=18",
+    "python": ">=3.10"
   }
 }

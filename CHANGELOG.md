@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.2.4 — 2026-12-15
+
+Audit follow-up: drag-drop SQL contract, NULL contrast, scoped Monitor CSS, unlink glyph, CI/pack hygiene.
+
+- Fix SQL drag-drop overlay to match phpMyAdmin JS (`display:none` → `fadeIn` / `slideDown`); full-screen fixed handler + bottom status panel; drop dead `dragover` / `has-imports` hooks
+- NULL cells: single AA rule via `$odp-light-dark`; remove conflicting `td.null` overrides in `_common.scss`
+- Scope Monitor Pause/Settings flex row to `:has(#monitorPauseResumeButton)` instead of every `.mb-3.d-print-none`
+- Map `.ic_s_unlink` to Lucide `unlink` (`link-broken.svg`)
+- Drop unused CSS (`.btn-pill` / `.btn-standard`, duplicate `mult_submit` / `#page_content`) and unused assets (`glasses.svg`, `logo_left.svg`)
+- CI: pin Actions to commit SHAs; `contents: write` only on the release job; zip excludes lab `docs/`
+- Document Python 3.10+ for icon scripts (`engines.python` + README)
+
 ## 2.2.3 — 2026-11-19
 
 Regression fixes for Monitor toolbar and Import ajax spinner.

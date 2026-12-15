@@ -26,7 +26,6 @@ a {
   }
 }
 
-button.mult_submit,
 .checkall_box + label {
   text-decoration: none;
   color: $accent-green;
@@ -192,11 +191,6 @@ input {
 }
 
 // --- NULL values ---
-td.null {
-  font-style: italic;
-  color: $text-muted !important;
-}
-
 div.null_div {
   height: 20px;
   text-align: center;
@@ -1239,16 +1233,6 @@ form.clock {
 
 
 
-// --- Page content ---
-div#page_content div {
-  &#tableslistcontainer {
-    margin-top: 1em;
-  }
-  &.result_query {
-    margin-top: 1em;
-  }
-}
-
 // --- Page errors ---
 #pma_errors {
   clear: both;
@@ -1357,10 +1341,6 @@ td a[href*="sql.php"] {
 
 .table td {
   color: $text-primary;
-}
-
-td.null {
-  color: $text-muted !important;
 }
 
 // --- "With selected" bar ---

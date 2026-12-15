@@ -190,14 +190,6 @@ input[type=submit].go-btn {
   font-size: 0.8125rem;
 }
 
-.btn-pill {
-  border-radius: $border-radius-pill;
-}
-
-.btn-standard {
-  border-radius: $border-radius-sm;
-}
-
 .btn:has(.icon),
 .btn-group .btn {
   border-radius: $border-radius-sm;
@@ -236,16 +228,16 @@ input[type=submit].go-btn {
   padding: $space-1;
 }
 
-// Monitor / toolbars: keep labeled buttons in a readable row
+// Monitor toolbar only (System monitor heading → Pause/Settings row)
 #monitorPauseResumeButton,
-.mb-3.d-print-none > .btn {
+.mb-3.d-print-none:has(#monitorPauseResumeButton) > .btn {
   width: auto;
   min-width: 0;
   height: auto;
   white-space: nowrap;
 }
 
-.mb-3.d-print-none {
+.mb-3.d-print-none:has(#monitorPauseResumeButton) {
   display: flex;
   flex-wrap: wrap;
   align-items: center;

@@ -7,13 +7,13 @@ const zipPath = path.join(root, "stygia.zip");
 const staging = path.join(root, ".pack-stygia");
 const themeDir = path.join(staging, "stygia");
 
+// Installable theme set only — lab docs/ stay in the repo, not the zip.
 const include = [
   "css",
   "img",
   "fonts",
   "jquery",
   "scss",
-  "docs",
   "theme.json",
   "screen.png",
   "README.md",

@@ -20,28 +20,28 @@
       <div id="navigation_controls_outer">
         <div id="navigation_controls">
           <a id="pma_navigation_collapse" href="#" title="Collapse all">
-            <img src="../img/dot.gif" class="icon ic_s_collapseall" alt="">
+            <img src="../../dot.gif" class="icon ic_s_collapseall" alt="">
           </a>
           <a id="pma_navigation_sync" href="#" title="Unlink from main panel">
-            <img id="sync-icon" src="../img/dot.gif" class="icon ic_s_link" alt="">
+            <img id="sync-icon" src="../../dot.gif" class="icon ic_s_link" alt="">
           </a>
         </div>
       </div>
-      <div class="tree-row"><img src="../img/dot.gif" class="icon ic_b_browse" alt=""><span>tabla de referencia</span></div>
+      <div class="tree-row"><img src="../../dot.gif" class="icon ic_b_browse" alt=""><span>tabla de referencia</span></div>
     </div>
   </div>
 
   <div class="pair">
     <figure>
-      <img src="../img/dot.gif" class="icon ic_s_link" alt="">
+      <img src="../../dot.gif" class="icon ic_s_link" alt="">
       <figcaption>ic_s_link (reposo synced)</figcaption>
     </figure>
     <figure>
-      <img src="../img/dot.gif" class="icon ic_s_unlink" alt="">
-      <figcaption>ic_s_unlink (hover / unsynced class)</figcaption>
+      <img src="../../dot.gif" class="icon ic_s_unlink" alt="">
+      <figcaption>ic_s_unlink (hover / unsynced — link-broken)</figcaption>
     </figure>
   </div>
-  <p style="margin-top:16px;color:#8d8d8d">Ambos deben verse idénticos: el hover de PMA solo cambia la clase; el estado unsynced se marca con el borde verde del control.</p>
+  <p style="margin-top:16px;color:#8d8d8d">Synced usa link; hover/unsynced usa link-broken. El borde verde del control sigue marcando el estado unsynced en el árbol.</p>
   <script>
     // Mimic phpMyAdmin main.js: swap classes on hover over #pma_navigation_sync
     const tree = document.getElementById('pma_navigation_tree');
